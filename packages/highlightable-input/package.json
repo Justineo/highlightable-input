@@ -45,7 +45,7 @@
     "prepare": "pnpm build"
   },
   "devDependencies": {
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "fast-glob": "^3.3.3",
     "lightningcss": "^1.33.0",
