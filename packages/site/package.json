@@ -12,7 +12,7 @@
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@vercel/analytics": "^2.0.1",
-    "@vitejs/plugin-react": "^6.3.1",
+    "@vitejs/plugin-react": "^6.4.0",
     "@vitejs/plugin-vue": "^6.1.2",
     "highlightable-input": "workspace:*",
     "react": "^19.3.1",
